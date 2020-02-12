@@ -14,6 +14,8 @@ https://new-yr.dt.r.appspot.com
 [유튜버 상세조회](https://github.com/dgu-pmos/YOUTUBE_RANKING_API/wiki/유튜버상세조회)
 
 # Admin
+[사용자 조회](https://github.com/dgu-pmos/YOUTUBE_RANKING_API/wiki/사용자조회)
+
 [유튜버 추가](https://github.com/dgu-pmos/YOUTUBE_RANKING_API/wiki/유튜버추가)
 
 [유튜버 수정](https://github.com/dgu-pmos/YOUTUBE_RANKING_API/wiki/유튜버수정)
