@@ -1,7 +1,7 @@
 Dyeon Youtube Ranking API Server
 
 # Base URL
-http://13.209.21.157:8080/
+https://new-yr.dt.r.appspot.com
 
 # User
 [관리자 계정 회원가입](https://github.com/dgu-pmos/YOUTUBE_RANKING_API/wiki/회원가입)
