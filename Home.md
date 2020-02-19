@@ -8,7 +8,7 @@ https://new-yr.dt.r.appspot.com
 
 [관리자 계정 로그인](https://github.com/dgu-pmos/YOUTUBE_RANKING_API/wiki/로그인)
 
-[JWT token 검증](https://github.com/dgu-pmos/YOUTUBE_RANKING_API/wiki/토큰검증)
+[토큰 검증](https://github.com/dgu-pmos/YOUTUBE_RANKING_API/wiki/토큰검증)
 
 # Ranking
 [랭킹 전체조회](https://github.com/dgu-pmos/YOUTUBE_RANKING_API/wiki/랭킹전체조회)
